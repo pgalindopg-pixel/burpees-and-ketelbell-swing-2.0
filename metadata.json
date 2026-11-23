@@ -1,0 +1,6 @@
+{
+  "name": "GymVision AI",
+  "description": "Contador inteligente de Burpees y Kettlebell Swings en tiempo real mediante cámara y detección de pose con MediaPipe.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
